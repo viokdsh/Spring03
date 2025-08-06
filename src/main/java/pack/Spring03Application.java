@@ -10,7 +10,7 @@ import org.springframework.web.bind.annotation.RestController;
 public class Spring03Application {
 	@GetMapping("/")
 	public String tiger() {
-		return "Spring03:1658";
+		return "Spring03:1730";
 	}
 	public static void main(String[] args) {
 		SpringApplication.run(Spring03Application.class, args);
